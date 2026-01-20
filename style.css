@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* styling the body */
+
+:root {
+  --Gradient-Color-Style: linear-gradient(
+    108deg,
+    #0a61fe 14.8%,
+    #c607fc 52.8%,
+    #fe0001 89.25%
+  );
+}
+body {
+  font-family: "DM Sans", sans-serif;
+  background: linear-gradient(
+    6deg,
+    #faf5f3 6.17%,
+    #ebe9fa 60.25%,
+    #fff 116.45%
+  );
+  color: #333;
+}
+
+.container {
+  
+  width: auto;
+  margin: 0 120px;
+  padding: 56px 0;
+  height: 100vh;
+
+}
+
+
+.logo img{
+  width: 136px;
+  height: auto;
+}
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+h1 {
+   font-family: "Onest", sans-serif;
+text-align: center;
+font-size: 52px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+letter-spacing: -2.6px;
+color: var(--Gradient-Color-Style)
+}
+
+header p {
+  color: #474545;
+  text-align: center;
+  font-family: "DM Sans", sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -1.2px;
+}
+.wrapper {
+  width: 100%;
+  max-width: 1440px;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.boxes {
+  display: flex;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  row-gap: 16px;
+}
+
+.first-color-box,
+.second-color-box,
+.third-color-box,
+.fourth-color-box,
+.fifth-color-box {
+  font-family: "DM Sans", sans-serif;
+  width: 300px;
+  height: 300px;
+  background-color: #ffffff;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #555;
+}
+
+button {
+  font-family: "DM Sans", sans-serif;
+  padding: 20px 24px;
+  font-size: 1.3rem;
+  font-weight: 550;
+  border: none;
+  border-radius: 12px;
+  background: var(
+    --Gradient-Color-Style,
+    linear-gradient(108deg, #0a61fe 14.8%, #c607fc 52.8%, #fe0001 89.25%)
+  );
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #1184ff;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.boxes h3 {
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.2s ease;
+}
+
+
+
+/* =========================
+   RESPONSIVE STYLES
+   ========================= */
+
+/* Large Tablets & Small Laptops */
+@media (max-width: 1200px) {
+  .container {
+    margin: 0 48px;
+  }
+
+  .boxes {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .first-color-box,
+  .second-color-box,
+  .third-color-box,
+  .fourth-color-box,
+  .fifth-color-box {
+    width: 260px;
+    height: 260px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+  h1 {
+    font-size: 42px;
+    letter-spacing: -2px;
+  }
+
+  header p {
+    font-size: 20px;
+  }
+
+  .container {
+    margin: 0 32px;
+    padding: 40px 0;
+  }
+
+  .boxes {
+    justify-content: center;
+  }
+
+  .first-color-box,
+  .second-color-box,
+  .third-color-box,
+  .fourth-color-box,
+  .fifth-color-box {
+    width: 240px;
+    height: 240px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .container {
+    margin: 0 16px;
+    padding: 32px 0;
+    height: auto;
+  }
+
+  header {
+    margin-bottom: 24px;
+  }
+
+  h1 {
+    font-size: 32px;
+    letter-spacing: -1.4px;
+  }
+
+  header p {
+    font-size: 16px;
+    letter-spacing: -0.4px;
+  }
+
+  .boxes {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .first-color-box,
+  .second-color-box,
+  .third-color-box,
+  .fourth-color-box,
+  .fifth-color-box {
+    width: 100%;
+    max-width: 340px;
+    height: 200px;
+  }
+
+  button {
+    width: 100%;
+    max-width: 340px;
+    font-size: 1.1rem;
+    padding: 16px 20px;
+  }
+
+  .logo img {
+    width: 110px;
+  }
+}
+
